@@ -16,7 +16,7 @@
 >* 5.2.3 [Casos de uso del sistema][Casos de uso del sistema]
 >* 5.3 [Requisitos no funcionales][Requisitos no funcionales]
 6. [Matriz de rastreabilidad Objetivos/ Requisitos][Matriz de rastreabilidad Objetivos/ Requisitos]
-7  [Glosario][Glosario]
+7.  [Glosario][Glosario]
 
   [home]: https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki
   [portada]: https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Portada
