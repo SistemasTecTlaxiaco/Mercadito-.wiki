@@ -1,1 +1,17 @@
-indice 
+## *ÍNDICE*
+
+## [Listado de Ilustraciones](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Lista-de-ilustraciones)
+##  [Lista de Tablas](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Lista-de-tablas)
+## [1.  Introducción](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Introducci%C3%B3n)
+## [2. Participantes del Proyecto ](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Participantes-del-Proyecto)
+## [3. Descripción del sistema](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Descripci%C3%B3n-del-Sistema)
+## [4. Objetivo del Sistema ](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Objetivos-del-Sistema)
+## [5 Catalogo de requisitos del sistema](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Cat%C3%A1logos-de-requisitos-del-sistema)
+## [5.1 Requisitos de almacenamiento de informacion](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Requisitos-de-almacenamiento-de-informaci%C3%B3n)
+## [5.2  Requisitos funcionales ](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Requisitos-Funcionales)
+## [5.2.1  Diagramas de casos de uso ](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Diagramas-de-caso-de-uso)
+## [5.2.2  Definición de actores ](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Definici%C3%B3n-de-actores)
+## [5.2.3  Casos de uso del sistema ](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Casos-de-uso-del-Sistema)
+## [5.3  Requisitos no funcionales ](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Requisitos-No-Funcionales)
+## [6. Matriz de rastreabilidad objetivos/requisitos](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Matriz-de-rastreabilidad-Objetivos---Requisitos)
+## [7. Glosario](https://github.com/SistemasTecTlaxiaco/Mercadito-/wiki/Glosario)
