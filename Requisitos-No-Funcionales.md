@@ -1,14 +1,14 @@
 PRODUCTOS
-•Usabilidad
-• Eficiencia
-• Dependebilidad
-• Seguridad
+Usabilidad
+Eficiencia
+Dependebilidad
+Seguridad
 
 ORGANIZACIONALES
-• Entorno
-•Desarrollo
+Entorno
+Desarrollo
 
 EXTERNOS
-• Regulatorios
-• Éticos
-• Legislativos
+Regulatorios
+Éticos
+Legislativos
