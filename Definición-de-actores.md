@@ -9,3 +9,5 @@ un actor especifica un rol jugado por un usuario o cualquier otro sistema que in
 ![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Actor1.jpeg)
 
 ![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Actor_2.jpeg)
+
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/actores.jpeg)
