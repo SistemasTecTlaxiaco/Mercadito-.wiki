@@ -16,6 +16,9 @@ Las características asociadas a los requisitos podrían ser, por ejemplo, las s
 
 •Estado
 
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Objetivos.jpeg)
+
+
 •Fecha de creación
 
 •Fecha de revisión
