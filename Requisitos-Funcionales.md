@@ -1,4 +1,6 @@
-Requisitos Funcionales
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Funcionales.png)
+
+Requisitos Funcionales de nuestro proyecto
 
 1.Registrar información y datos del usuario.
 Descripción: Se registrará en el sistema toda la información necesaria para llevar a cabo el registro de una persona y así poder hacer el envió
