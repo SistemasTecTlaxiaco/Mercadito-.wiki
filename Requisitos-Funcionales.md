@@ -1,4 +1,5 @@
 ![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Funcionales.png)
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Funcionales_2.png)
 
 Requisitos Funcionales de nuestro proyecto
 
