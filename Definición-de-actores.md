@@ -7,3 +7,5 @@ Se le llama actor a toda entidad externa al sistema que guarda una relación con
 un actor especifica un rol jugado por un usuario o cualquier otro sistema que interactúa con el sujeto. Los actores pueden representar roles jugados por usuarios humanos, hardware externo, u otros sujetos. Un actor no necesariamente representa una entidad física específica, sino simplemente una faceta particular (es decir, un "rol") de alguna actividad que es relevante a la especificación de sus casos de uso asociados.
 
 ![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Actor1.jpeg)
+
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Actor_2.jpeg)
