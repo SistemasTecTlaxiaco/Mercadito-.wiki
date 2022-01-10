@@ -1,3 +1,5 @@
 En esta práctica, primero se define el objetivo esperado realizamos esta idea. Para esto, elegimos reunirnos Y discutir los puntos clave de la operación, y sobre esta base, determinar y definir los requisitos correspondientes que se deben cumplir al final del desarrollo. y así mismo modo, lo que los clientes y consumidores quieren de este proyecto.
 Las transacciones que en él se realicen serán lo más transparentes posibles, con consenso entre las partes negociadoras. Uno de los propósitos es que los usuarios (compradores o vendedores) siempre estén contentos con lo que pueden hacer dentro de la plataforma.
 Se busca también que estos productos sean conocidas y adquiridos incluso en lugares extranjeros (las ambiciones son muchas).
+
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/ciclo.jpeg)
