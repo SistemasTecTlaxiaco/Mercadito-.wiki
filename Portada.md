@@ -1,1 +1,1 @@
-as
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Portada.jpg)
