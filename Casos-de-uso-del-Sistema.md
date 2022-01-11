@@ -10,6 +10,41 @@ Alta de Usuario
 
 ![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Alta%20de%20usuario.jpeg)
 
+Baja de un usuario
+
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Baja%20de%20usuario.jpeg)
+
+Modificación de los datos del usuario
+
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Modificacion.jpeg)
+
+Casos de uso del subsistema Gestión del Producto
+
+Alta del producto
+
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Alta%20del%20producto.jpeg)
+
+Baja del producto
+
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/baja%20del%20producto.jpeg)
+
+Modificación de los datos del Producto
+
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Modificacion%20del%20producto.jpeg)
+
+Subsistema Gestión de las ventas realizadas
+
+Registrar las ventas realizadas
+
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Registrar%20las%20ventas%20realizadas.jpeg)
+
+Registrar las compras realizadas
+
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/compras%20realizadas.jpeg)
+
+Devolución de venta
+
+![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/devolucion.jpeg)
 
 
 
