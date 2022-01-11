@@ -5,6 +5,7 @@ En la sección 5.3., diagramas de casos de uso, se presentaron dos figuras, corr
 
 
 Subsistema Gestión de Usuarios
+
 Alta de Usuario
 
 ![](https://github.com/SistemasTecTlaxiaco/Mercadito-/blob/main/Alta%20de%20usuario.jpeg)
